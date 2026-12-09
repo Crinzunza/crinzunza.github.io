@@ -1,6 +1,11 @@
 # Newest first. `date` as YYYY-MM (or YYYY if the month is unknown).
 # `link` is optional; internal links start with /.
 
+- date: 2026-12
+  en: "Published in ESAIM: Mathematical Modelling and Numerical Analysis 60(6), 3201–3243: a five-field mixed formulation for the fully dynamic Biot–Brinkman model, with J. Camaño and S. Caucao."
+  es: "Publicado en ESAIM: Mathematical Modelling and Numerical Analysis 60(6), 3201–3243: una formulación mixta de cinco campos para el modelo de Biot–Brinkman totalmente dinámico, con J. Camaño y S. Caucao."
+  link: "https://doi.org/10.1051/m2an/2026094"
+
 - date: 2026-11
   en: "Accepted in ESAIM: Mathematical Modelling and Numerical Analysis: a five-field mixed formulation for the fully dynamic Biot–Brinkman model, with J. Camaño and S. Caucao."
   es: "Aceptado en ESAIM: Mathematical Modelling and Numerical Analysis: una formulación mixta de cinco campos para el modelo de Biot–Brinkman totalmente dinámico, con J. Camaño y S. Caucao."
