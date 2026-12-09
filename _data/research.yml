@@ -11,8 +11,8 @@
   - src: /assets/img/figs/fivefield-exact.svg
     width: 666
     height: 180
-    en: 'Exact solution of Example 1 in J. Camaño, S. Caucao and C. Inzunza, <em>A five-field mixed formulation for the fully dynamic Biot–Brinkman model</em> (ESAIM: M2AN, accepted): shear stress, fluid-velocity and displacement magnitudes, and pore pressure at t = 0.'
-    es: 'Solución exacta del Ejemplo 1 de J. Camaño, S. Caucao y C. Inzunza, <em>A five-field mixed formulation for the fully dynamic Biot–Brinkman model</em> (ESAIM: M2AN, aceptado): tensión de corte, magnitudes de la velocidad del fluido y del desplazamiento, y presión de poro en t = 0.'
+    en: 'Exact solution of Example 1 in J. Camaño, S. Caucao and C. Inzunza, <em>A five-field mixed formulation for the fully dynamic Biot–Brinkman model</em> (ESAIM: M2AN 60(6), 2026): shear stress, fluid-velocity and displacement magnitudes, and pore pressure at t = 0.'
+    es: 'Solución exacta del Ejemplo 1 de J. Camaño, S. Caucao y C. Inzunza, <em>A five-field mixed formulation for the fully dynamic Biot–Brinkman model</em> (ESAIM: M2AN 60(6), 2026): tensión de corte, magnitudes de la velocidad del fluido y del desplazamiento, y presión de poro en t = 0.'
   figure: thumb-poro.svg
   en:
     title: Poroelasticity and multiphysics coupling
