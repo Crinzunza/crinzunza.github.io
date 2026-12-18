@@ -36,6 +36,8 @@ en:
   theme_dark: "Dark mode"
   menu: "Menu"
   updated: "Last updated"
+  supervision: "Thesis supervision"
+  coadvised: "Co-advised with"
 es:
   name: Español
   switch_label: "English"
@@ -72,3 +74,5 @@ es:
   theme_dark: "Modo oscuro"
   menu: "Menú"
   updated: "Última actualización"
+  supervision: "Dirección de tesis"
+  coadvised: "Co-guiada con"

@@ -219,6 +219,12 @@ p { margin: 0 0 1rem; }
 .teach-role { font-size: .9rem; margin: 0 0 .75rem; }
 .courses { margin: 0; padding-left: 1.1rem; }
 .courses li { margin-bottom: .2rem; }
+.students { list-style: none; margin: 0; padding: 0; }
+.students li + li { margin-top: 1.25rem; }
+.student-name { font-weight: 600; margin: 0 0 .15rem; }
+.student-title { font-style: italic; margin: 0 0 .35rem; }
+.supervision .teach-role { margin: 0 0 .35rem; }
+.supervision h2 { margin-bottom: .8rem; }
 
 .facts { display: grid; grid-template-columns: max-content 1fr; gap: .6rem 2rem; margin: 0 0 3.5rem; padding: 1.5rem 0; border-block: 1px solid var(--rule); max-width: 46rem; }
 .facts dt { font-family: var(--sans); font-size: .88rem; color: var(--muted); padding-top: .15rem; }
