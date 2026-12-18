@@ -4,6 +4,24 @@
   <header class="page-head">
     <h1>{{ t.nav.teaching }}</h1>
   </header>
+  {%- if site.data.students %}
+  <section class="teach supervision" aria-labelledby="teach-supervision">
+    <p class="news-date">{{ site.data.students.last.years }}</p>
+    <div>
+      <h2 id="teach-supervision">{{ t.supervision }}</h2>
+      <ul class="students">
+        {%- for s in site.data.students %}
+        <li>
+          <p class="student-name">{{ s.name }}</p>
+          <p class="teach-role">{{ s.program }} ({{ s.period[L] }}).</p>
+          <p class="student-title">{{ s.title }}</p>
+          {%- if s.coadvisor %}<p class="teach-role">{{ t.coadvised }} {{ s.coadvisor }}.</p>{% endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </section>
+  {%- endif %}
   {%- for e in site.data.teaching %}
   <section class="teach" aria-labelledby="teach-{{ forloop.index }}">
     <p class="news-date">{{ e.years }}</p>
